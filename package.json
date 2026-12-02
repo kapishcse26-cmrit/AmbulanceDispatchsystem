@@ -1,0 +1,12 @@
+{
+  "name": "response-dispatch-bengaluru-connected-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Three-role ambulance dispatch demonstration with Netlify Functions and shared Netlify Blobs storage",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.11"
+  }
+}
